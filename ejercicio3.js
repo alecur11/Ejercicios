@@ -3,3 +3,5 @@ for (let i=0; i<50000; i++){
         console.log(i)
     }
     }
+
+// esto esta bien pero esta mal la indentacion
